@@ -10,8 +10,8 @@ MODEL_NAME = os.getenv("MODEL_NAME", "openai/clip-vit-base-patch32")
 
 # Labels métier passés au modèle en zero-shot
 CANDIDATE_LABELS = [
-    "une photo nette, propre, bien éclairée et de grande qualité",
-    "une photo floue, rayée, défraîchie, ancienne et de mauvaise qualité",
+    "a photo of a flawless, well-finished manufactured product",
+    "a photo of a defective product with a scratch, crack or broken part",
 ]
 
 LABEL_MAPPING = {
